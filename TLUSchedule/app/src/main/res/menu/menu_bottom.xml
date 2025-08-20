@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_schedule"
+        android:icon="@drawable/ic_outline_event_24"
+        android:title="Lịch" />
+    <item
+        android:id="@+id/nav_progress"
+        android:icon="@drawable/ic_outline_leaderboard_24"
+        android:title="Tiến độ" />
+    <item
+        android:id="@+id/nav_notify"
+        android:icon="@drawable/ic_outline_notifications_24"
+        android:title="Thông báo" />
+</menu>

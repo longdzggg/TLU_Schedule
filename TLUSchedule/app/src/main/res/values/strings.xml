@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">TLU Schedule</string>
+    <string name="title_schedule">Lịch học</string>
+    <string name="title_progress">Tiến độ</string>
+    <string name="title_notifications">Thông báo</string>
+    <string name="label_today">Hôm nay</string>
+    <string name="label_this_week">Tuần này</string>
+    <string name="label_mark_all_read">Đánh dấu tất cả đã đọc</string>
+</resources>

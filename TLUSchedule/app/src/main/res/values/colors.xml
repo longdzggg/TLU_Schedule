@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tluBlue">#2E6CF6</color>
+    <color name="tluGray">#F2F4F7</color>
+    <color name="tluDark">#111827</color>
+    <color name="tluText">#374151</color>
+
+
+    <color name="badgeGrayBg">#EEF2FF</color>
+    <color name="badgeGrayText">#4B5563</color>
+
+
+    <color name="badgeGreenBg">#E8F8EE</color>
+    <color name="badgeGreenText">#0E9F6E</color>
+
+
+    <color name="badgeRedBg">#FDECEC</color>
+    <color name="badgeRedText">#DC2626</color>
+
+
+    <color name="cardStrokeRed">#F87171</color>
+    <color name="cardStrokeDefault">#E5E7EB</color>
+
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
